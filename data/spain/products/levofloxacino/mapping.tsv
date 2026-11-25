@@ -1,6 +1,6 @@
 cod_nacion	nro_definitivo	concept_id	concept_name	concept_code	mapping_type	comment	suggestion	last_updated_date
 602811	69697	1742255	levofloxacin 500 MG Oral Tablet	199885	EXACT			2026-03-12
-602862	62065	1742258	levofloxacin 500 MG Oral Tablet [Levaquin]	211816	EXACT			2026-03-12
+602862	62065	1742255	levofloxacin 500 MG Oral Tablet	199885	EXACT			2026-11-25
 602942	68868	46287443	100 ML levofloxacin 5 MG/ML Injection	1665507	EXACT			2026-03-12
 603189	69386	46287443	100 ML levofloxacin 5 MG/ML Injection	1665507	EXACT			2026-03-12
 603386	72311	1742255	levofloxacin 500 MG Oral Tablet	199885	EXACT			2026-03-12
@@ -20,12 +20,13 @@ cod_nacion	nro_definitivo	concept_id	concept_name	concept_code	mapping_type	comm
 606219	77755	1742255	levofloxacin 500 MG Oral Tablet	199885	EXACT			2026-03-12
 606826	68867	46287443	100 ML levofloxacin 5 MG/ML Injection	1665507	EXACT			2026-03-12
 607013	82917	46287443	100 ML levofloxacin 5 MG/ML Injection	1665507	EXACT	source presentation is 500 mg in 100 ml; volume-specific concept matches the labeled infusion better		2026-03-15
+607942	91030	46287443	100 ML levofloxacin 5 MG/ML Injection	1665507	EXACT			2026-11-25
 659159	68867	46287443	100 ML levofloxacin 5 MG/ML Injection	1665507	EXACT			2026-03-12
 659160	68868	46287443	100 ML levofloxacin 5 MG/ML Injection	1665507	EXACT			2026-03-12
 660461	69567	1742255	levofloxacin 500 MG Oral Tablet	199885	EXACT			2026-03-12
-660589	62066	46287444	100 ML levofloxacin 5 MG/ML Injection [Levaquin]	1665508	EXACT			2026-03-12
-660597	62065	1742258	levofloxacin 500 MG Oral Tablet [Levaquin]	211816	EXACT			2026-03-12
-660605	62065	1742258	levofloxacin 500 MG Oral Tablet [Levaquin]	211816	EXACT			2026-03-12
+660589	62066	46287443	100 ML levofloxacin 5 MG/ML Injection	1665507	EXACT			2026-11-25
+660597	62065	1742255	levofloxacin 500 MG Oral Tablet	199885	EXACT			2026-11-25
+660605	62065	1742255	levofloxacin 500 MG Oral Tablet	199885	EXACT			2026-11-25
 663847	69386	46287443	100 ML levofloxacin 5 MG/ML Injection	1665507	EXACT			2026-03-12
 663925	71386	1742255	levofloxacin 500 MG Oral Tablet	199885	EXACT			2026-03-12
 664503	71804	46287443	100 ML levofloxacin 5 MG/ML Injection	1665507	EXACT			2026-03-12
@@ -99,7 +100,7 @@ cod_nacion	nro_definitivo	concept_id	concept_name	concept_code	mapping_type	comm
 710971	80897	1742254	levofloxacin 250 MG Oral Tablet	199884	EXACT			2026-03-12
 714299	81632	1742255	levofloxacin 500 MG Oral Tablet	199885	EXACT			2026-03-12
 719204	81632	1742255	levofloxacin 500 MG Oral Tablet	199885	EXACT			2026-03-12
-720035	114973001	1742253	levofloxacin	82122	BROAD	EU-only product; inhaled levofloxacin (Quinsair) has no FDA-approved equivalent and no RxNorm concept	levofloxacin 100 MG/ML Inhalation Solution	2026-03-22
+720035	114973001	44135463	2.4 ML Levofloxacin 100 MG/ML Inhalant Solution [Quinsair]	OMOP1130094	EXACT	AEMPS SmPC confirms 100 mg/mL, 240 mg per 2.4 mL ampoule; source principios_activos lists 80 mg. Extension retains inhalation form and unit dose; see sources.md.	2.4 ML levofloxacin 100 MG/ML Inhalation Solution [Quinsair]	2026-11-25
 723851	72160	46287443	100 ML levofloxacin 5 MG/ML Injection	1665507	EXACT			2026-03-12
 726495	84399	1742255	levofloxacin 500 MG Oral Tablet	199885	EXACT			2026-03-12
 726496	84399	1742255	levofloxacin 500 MG Oral Tablet	199885	EXACT			2026-03-12

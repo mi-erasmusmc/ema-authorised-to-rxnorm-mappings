@@ -40,6 +40,7 @@ cod_nacion	nro_definitivo	concept_id	concept_name	concept_code	mapping_type	comm
 767494	8340405CIP	19015804	lercanidipine 20 MG Oral Tablet	349485	EXACT			2026-11-09
 767731	8321702C	19017657	lercanidipine 10 MG Oral Tablet [Zanidip]	153681	EXACT			2026-03-13
 767732	8340405C	19015804	lercanidipine 20 MG Oral Tablet	349485	EXACT	Spain brand ZANIDIP has a 10 MG branded RxNorm concept, but no matching 20 MG branded concept was found; kept 20 MG generic exact.		2026-03-13
+768406	8340405CIP1	19015804	lercanidipine 20 MG Oral Tablet	349485	EXACT	Strength and form confirmed by des_nomco and des_dcp; des_dosific is En revisión.		2026-11-25
 768928	8321702CIP	19017656	lercanidipine 10 MG Oral Tablet	153680	EXACT			2026-03-13
 768930	8340405CIP2	19015804	lercanidipine 20 MG Oral Tablet	349485	EXACT			2026-03-13
 768953	8321702CIP1	19017657	lercanidipine 10 MG Oral Tablet [Zanidip]	153681	EXACT			2026-03-13

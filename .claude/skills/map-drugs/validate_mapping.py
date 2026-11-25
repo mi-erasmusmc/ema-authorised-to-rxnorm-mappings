@@ -77,6 +77,9 @@ EXACT_NO_DOSE_FORM_EXEMPT_CODES = {
     "OMOP2328680",  # 0.1 / 0.006 MG/ACTUAT Inhalant Solution [Foster]
     "OMOP2078884",  # 0.2 / 0.006 MG/ACTUAT Inhalant Solution [Foster]
     "OMOP1144410",  # 0.1 / 0.006 MG/ACTUAT Inhalant Solution [FORMODUAL]
+    # Quinsair nebuliser solution uses the legacy Extension term "Inhalant Solution".
+    # AEMPS/EMA confirm 240 mg per 2.4 mL ampoule (100 mg/mL).
+    "OMOP1130094",  # 2.4 ML Levofloxacin 100 MG/ML Inhalant Solution [Quinsair]
     # OMOP extension concept for amorolfine medicated nail lacquer.
     # Uses "Medicated nail lacquer", a European dose form term not in RxNorm's standard vocabulary.
     # No standard RxNorm nail lacquer concept exists.

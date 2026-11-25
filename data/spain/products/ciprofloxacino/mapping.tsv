@@ -7,6 +7,7 @@ cod_nacion	nro_definitivo	concept_id	concept_name	concept_code	mapping_type	comm
 605786	68095	46287382	100 ML ciprofloxacin 2 MG/ML Injection	1665210	EXACT			2026-03-30
 605787	68095	46287384	200 ML ciprofloxacin 2 MG/ML Injection	1665212	EXACT			2026-03-30
 607128	68095	46287382	100 ML ciprofloxacin 2 MG/ML Injection	1665210	EXACT			2026-03-30
+607982	90223	46287382	100 ML ciprofloxacin 2 MG/ML Injection	1665210	EXACT			2026-11-25
 610873		19075380	ciprofloxacin 500 MG Oral Tablet	309309	EXACT			2026-03-12
 618934		1797515	ciprofloxacin 250 MG Oral Tablet	197511	EXACT			2026-03-12
 626846	65447	1797516	ciprofloxacin 750 MG Oral Tablet	197512	EXACT			2026-03-12
@@ -79,9 +80,9 @@ cod_nacion	nro_definitivo	concept_id	concept_name	concept_code	mapping_type	comm
 621086		19075380	ciprofloxacin 500 MG Oral Tablet	309309	EXACT			2026-03-12
 626663		19075380	ciprofloxacin 500 MG Oral Tablet	309309	EXACT			2026-03-12
 626838		1797515	ciprofloxacin 250 MG Oral Tablet	197511	EXACT			2026-03-12
-637199		19030164	ciprofloxacin 750 MG Oral Tablet [Cipro]	205771	EXACT			2026-03-12
+637199		1797516	ciprofloxacin 750 MG Oral Tablet	197512	EXACT			2026-11-25
 637504		19075380	ciprofloxacin 500 MG Oral Tablet	309309	EXACT			2026-03-12
-637587		19030163	ciprofloxacin 500 MG Oral Tablet [Cipro]	205770	EXACT			2026-03-12
+637587		19075380	ciprofloxacin 500 MG Oral Tablet	309309	EXACT			2026-11-25
 638163		46287382	100 ML ciprofloxacin 2 MG/ML Injection	1665210	EXACT			2026-03-30
 639013		19075380	ciprofloxacin 500 MG Oral Tablet	309309	EXACT			2026-03-12
 641621		46287384	200 ML ciprofloxacin 2 MG/ML Injection	1665212	EXACT			2026-03-30
@@ -157,11 +158,11 @@ cod_nacion	nro_definitivo	concept_id	concept_name	concept_code	mapping_type	comm
 793802		21120876	Ciprofloxacin 3 MG/ML Otic Solution	OMOP359820	EXACT			2026-03-12
 800268		19075380	ciprofloxacin 500 MG Oral Tablet	309309	EXACT			2026-03-12
 804518		19075380	ciprofloxacin 500 MG Oral Tablet	309309	EXACT			2026-03-12
-824474		19030164	ciprofloxacin 750 MG Oral Tablet [Cipro]	205771	EXACT			2026-03-12
-827220		19030163	ciprofloxacin 500 MG Oral Tablet [Cipro]	205770	EXACT			2026-03-12
-828194		19030162	ciprofloxacin 250 MG Oral Tablet [Cipro]	205769	EXACT			2026-03-12
-828665		19030163	ciprofloxacin 500 MG Oral Tablet [Cipro]	205770	EXACT			2026-03-12
-829309		19030162	ciprofloxacin 250 MG Oral Tablet [Cipro]	205769	EXACT			2026-03-12
+824474		1797516	ciprofloxacin 750 MG Oral Tablet	197512	EXACT			2026-11-25
+827220		19075380	ciprofloxacin 500 MG Oral Tablet	309309	EXACT			2026-11-25
+828194		1797515	ciprofloxacin 250 MG Oral Tablet	197511	EXACT			2026-11-25
+828665		19075380	ciprofloxacin 500 MG Oral Tablet	309309	EXACT			2026-11-25
+829309		1797515	ciprofloxacin 250 MG Oral Tablet	197511	EXACT			2026-11-25
 845891		46287382	100 ML ciprofloxacin 2 MG/ML Injection	1665210	EXACT			2026-03-30
 999772		1797515	ciprofloxacin 250 MG Oral Tablet	197511	EXACT			2026-03-12
 999773		1797515	ciprofloxacin 250 MG Oral Tablet	197511	EXACT			2026-03-12

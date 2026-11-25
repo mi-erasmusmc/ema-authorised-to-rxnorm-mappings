@@ -1,5 +1,6 @@
 cod_nacion	nro_definitivo	concept_id	concept_name	concept_code	mapping_type	comment	suggestion	last_updated_date
 620427	48194	46234523	doxycycline hyclate 100 MG Oral Capsule	1649988	EXACT			2026-03-12
+626283	50521	19076753	doxycycline hyclate 100 MG Injection	310027	BROAD	AEMPS confirms single-use 5 mL ampoule at 20 mg/mL. Concept retains the 100 mg unit dose but omits concentration and volume; no matching single-use solution concept found. See sources.md.	5 ML doxycycline hyclate 20 MG/ML Injection	2026-11-25
 656664	47796	46234523	doxycycline hyclate 100 MG Oral Capsule	1649988	EXACT			2026-03-12
 673323	73622	40171394	doxycycline anhydrous 40 MG Delayed Release Oral Capsule [Oracea]	901401	EXACT			2026-03-12
 677112	61230	46234415	doxycycline hyclate 50 MG Oral Capsule	1649405	EXACT			2026-03-12
@@ -15,8 +16,8 @@ cod_nacion	nro_definitivo	concept_id	concept_name	concept_code	mapping_type	comm
 697404	61226	46234523	doxycycline hyclate 100 MG Oral Capsule	1649988	EXACT			2026-03-12
 697405	61227	19103300	doxycycline 200 MG Oral Capsule	409837	EXACT			2026-03-12
 699841	47831	46234523	doxycycline hyclate 100 MG Oral Capsule	1649988	EXACT			2026-03-12
-701108	78353	40239976	doxycycline hyclate 0.1 MG/MG Oral Gel	1113433	BROAD	Spain labels a 140 MG/G periodontal gel; RxNorm only exposes oral gel concepts and not the matching higher-strength periodontal presentation.	doxycycline hyclate 140 MG/G Oral Gel	2026-04-02
+701108	78353	21071374	Doxycycline 0.14 MG/MG Oral Gel	OMOP348410	EXACT	AEMPS confirms 140 mg doxycycline (as hyclate) per gram, equivalent to 0.14 mg/mg. Oral Gel covers the periodontal application; Extension supplies the matching strength. See sources.md.		2026-11-25
 703176	73622	40171394	doxycycline anhydrous 40 MG Delayed Release Oral Capsule [Oracea]	1113424	EXACT			2026-03-13
-626283	50521	19076753	doxycycline hyclate 100 MG Injection	310027	EXACT			2026-03-12
-846220	46554	19126165	doxycycline calcium 10 MG/ML Oral Suspension [Vibramycin]	702296	EXACT	Vibracina is the Spanish brand name for Vibramycin		2026-03-13
-846246	50521	19076753	doxycycline hyclate 100 MG Injection	310027	EXACT			2026-03-12
+747782	48194	46234523	doxycycline hyclate 100 MG Oral Capsule	1649988	EXACT			2026-11-25
+846220	46554	41402664	60 ML Doxycycline 10 MG/ML Oral Suspension	OMOP2600626	EXACT	AEMPS confirms doxycycline as hyclate, not calcium. Extension matches 10 mg/mL suspension in the 60 mL bottle; no matching concentration-level concept found. See sources.md.		2026-11-25
+846246	50521	19076753	doxycycline hyclate 100 MG Injection	310027	BROAD	AEMPS confirms single-use 5 mL ampoule at 20 mg/mL. Concept retains the 100 mg unit dose but omits concentration and volume; no matching single-use solution concept found. See sources.md.	5 ML doxycycline hyclate 20 MG/ML Injection	2026-11-25
