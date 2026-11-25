@@ -39,3 +39,4 @@ cod_nacion	nro_definitivo	concept_id	concept_name	concept_code	mapping_type	comm
 767303	6400313C	19080125	latanoprost 0.05 MG/ML Ophthalmic Solution	314072	EXACT			2026-03-13
 768482	89011	19080125	latanoprost 0.05 MG/ML Ophthalmic Solution	314072	EXACT			2026-04-16
 770723	88819	19080125	latanoprost 0.05 MG/ML Ophthalmic Solution	314072	EXACT	Source unidad_contenido incorrectly says otic; product name, route and AEMPS SmPC confirm ophthalmic use (https://cima.aemps.es/cima/dochtml/ft/88819/FT_88819.html).		2026-11-20
+771995	1231763001IP	19080125	latanoprost 0.05 MG/ML Ophthalmic Solution	314072	EXACT	EMA confirms 50 micrograms/mL despite source strength under review. Catiolanze emulsion is normalized to Ophthalmic Solution in RxNorm Extension (OMOP5582959); standard RxNorm captures the same normalized presentation. https://www.ema.europa.eu/en/documents/product-information/catiolanze-epar-product-information_en.pdf		2026-11-25
