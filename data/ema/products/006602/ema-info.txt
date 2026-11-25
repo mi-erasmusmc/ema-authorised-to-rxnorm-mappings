@@ -1,0 +1,12 @@
+EMA product number: EMEA/H/C/006602
+Name of medicine: VaxRabeo
+Medicine status: Authorised
+International non-proprietary name (INN) / common name: rabies vaccine (inactivated) for human
+Active substance: Rabies virus (inactivated) strain WISTAR (PM/WI 38-1503-3M)
+Therapeutic area (MeSH): Rabies
+ATC code (human): J07BG01
+Pharmacotherapeutic group (human): Vaccines
+Therapeutic indication: VaxRabeo is indicated for pre-exposure and post-exposure prophylaxis against rabies in individuals of all age groups.VaxRabeo should be used in accordance with official recommendations.
+Biosimilar: No
+Generic or hybrid: 
+Medicine URL: https://www.ema.europa.eu/en/medicines/human/EPAR/vaxrabeo
