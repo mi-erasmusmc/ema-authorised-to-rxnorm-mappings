@@ -1,0 +1,1 @@
+Pebrilzo has an FDA equivalent (pertuzumab-qcay), but no Pebrilzo or pertuzumab-qcay concept was found in RxNorm or RxNorm Extension. BROAD fallback to unbranded pertuzumab with matching concentration and 14 mL single-dose volume; review when suffix-specific concepts become available.

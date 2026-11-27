@@ -1,0 +1,12 @@
+EMA product number: EMEA/H/C/007122
+Name of medicine: Rasonque
+Medicine status: Authorised
+International non-proprietary name (INN) / common name: Daraxonrasib
+Active substance: daraxonrasib
+Therapeutic area (MeSH): Pancreatic Neoplasms
+ATC code (human): L01XX
+Pharmacotherapeutic group (human): Antineoplastic agents
+Therapeutic indication: Rasonque as monotherapy is indicated for the treatment of adult patients with metastatic pancreatic adenocarcinoma who have received at least one prior systemic therapy.
+Biosimilar: No
+Generic or hybrid: 
+Medicine URL: https://www.ema.europa.eu/en/medicines/human/EPAR/rasonque
