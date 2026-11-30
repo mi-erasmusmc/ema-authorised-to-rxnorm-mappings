@@ -1,3 +1,4 @@
 cod_nacion	nro_definitivo	concept_id	concept_name	concept_code	mapping_type	comment	suggestion	last_updated_date
-658634	68550	44123698	Carbetocin 0.1 MG/ML Injectable Solution	OMOP1118329	EXACT			2026-03-13
+658634	68550	43269646	1 ML Carbetocin 0.1 MG/ML Injection	OMOP560669	EXACT	Single-use 1 mL vial per AEMPS SmPC sections 4.2 and 6.5; Injection matches the presentation.		2026-11-30
 704322	79228	21175755	1 ML Carbetocin 0.1 MG/ML Prefilled Syringe	OMOP299200	EXACT			2026-03-14
+772059	91641	43269646	1 ML Carbetocin 0.1 MG/ML Injection	OMOP560669	EXACT			2026-11-30
