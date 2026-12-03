@@ -79,3 +79,4 @@ cod_nacion	nro_definitivo	concept_id	concept_name	concept_code	mapping_type	comm
 768848	3135414CIP	43025229	ezetimibe 10 MG / rosuvastatin 10 MG Oral Capsule	OMOP4840331	EXACT			2026-03-31
 769719	3135414CIP1	43025229	ezetimibe 10 MG / rosuvastatin 10 MG Oral Capsule	OMOP4840331	EXACT			2026-03-31
 769720	3135514CIP2	43025238	ezetimibe 10 MG / rosuvastatin 20 MG Oral Capsule	OMOP4840340	EXACT			2026-03-31
+772427	3147917CIP3	36026843	ezetimibe 10 MG / rosuvastatin 20 MG Oral Tablet	2535745	EXACT	AEMPS SmPC confirms 20 mg rosuvastatin and 10 mg ezetimibe while des_dosific is under review.		2026-12-03

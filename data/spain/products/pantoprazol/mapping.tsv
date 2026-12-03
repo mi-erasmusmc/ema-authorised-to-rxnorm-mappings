@@ -240,6 +240,8 @@ cod_nacion	nro_definitivo	concept_id	concept_name	concept_code	mapping_type	comm
 769114	BE318254IP2	948079	pantoprazole 20 MG Delayed Release Oral Tablet	251872	EXACT			2026-03-12
 769115	BE318272IP2	19080217	pantoprazole 40 MG Delayed Release Oral Tablet	314200	EXACT			2026-03-12
 770516	772991623042018IP	19080217	pantoprazole 40 MG Delayed Release Oral Tablet	314200	EXACT			2026-11-09
+771952	PA2229010001IP1	948079	pantoprazole 20 MG Delayed Release Oral Tablet	251872	EXACT			2026-12-03
+771953	PA2229010002IP1	19080217	pantoprazole 40 MG Delayed Release Oral Tablet	314200	EXACT			2026-12-03
 776344	62578	948079	pantoprazole 20 MG Delayed Release Oral Tablet	251872	EXACT			2026-03-12
 776435	62580	948079	pantoprazole 20 MG Delayed Release Oral Tablet	251872	EXACT			2026-03-12
 907089	61001	19080217	pantoprazole 40 MG Delayed Release Oral Tablet	314200	EXACT			2026-03-12
