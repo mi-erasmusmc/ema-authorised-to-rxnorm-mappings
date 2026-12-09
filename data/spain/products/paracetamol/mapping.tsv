@@ -14,6 +14,7 @@ cod_nacion	nro_definitivo	concept_id	concept_name	concept_code	mapping_type	comm
 606090	74477	19112656	100 ML acetaminophen 10 MG/ML Injection	483017	EXACT			2026-03-12
 606250	72478	44818333	acetaminophen 500 MG Effervescent Oral Tablet	1536880	EXACT			2026-03-12
 607696	88987	19112656	100 ML acetaminophen 10 MG/ML Injection	483017	EXACT			2026-03-12
+607985	91361	19112656	100 ML acetaminophen 10 MG/ML Injection	483017	EXACT			2026-12-09
 622266	65338	41052861	Acetaminophen 1000 MG Oral Solution	OMOP2250823	EXACT			2026-04-03
 629501	23203	19020053	acetaminophen 500 MG Oral Tablet	198440	EXACT			2026-03-12
 642272	52010	1125393	acetaminophen 650 MG Oral Tablet	198444	EXACT			2026-03-12

@@ -1,6 +1,7 @@
 cod_nacion	nro_definitivo	concept_id	concept_name	concept_code	mapping_type	comment	suggestion	last_updated_date
-600307	67042	1319135	nimodipine 0.2 MG/ML Injectable Solution	199491	EXACT			2026-03-13
-641969	58075	1319135	nimodipine 0.2 MG/ML Injectable Solution	199491	EXACT			2026-03-13
+600307	67042	21058968	50 ML Nimodipine 0.2 MG/ML Injection	OMOP318733	EXACT	AEMPS SmPC confirms a 50 mL IV infusion vial and prohibits reuse of residual solution (https://cima.aemps.es/cima/dochtml/ft/67042/FT_67042.html).		2026-12-09
+641969	58075	21127592	50 ML Nimodipine 0.2 MG/ML Injection [Nimotop]	OMOP318735	EXACT	AEMPS SmPC confirms a 50 mL IV infusion vial and prohibits reuse of residual solution (https://cima.aemps.es/cima/dochtml/ft/58075/FT_58075.html).		2026-12-09
+983759	58075	21127592	50 ML Nimodipine 0.2 MG/ML Injection [Nimotop]	OMOP318735	EXACT	AEMPS SmPC confirms a 50 mL IV infusion vial and prohibits reuse of residual solution (https://cima.aemps.es/cima/dochtml/ft/58075/FT_58075.html).		2026-12-09
 658203	58074	1319136	nimodipine 30 MG Oral Tablet	199783	EXACT			2026-03-13
 672065	58074	1319136	nimodipine 30 MG Oral Tablet	199783	EXACT			2026-03-13
 727704	84780	1319136	nimodipine 30 MG Oral Tablet	199783	EXACT			2026-03-13
