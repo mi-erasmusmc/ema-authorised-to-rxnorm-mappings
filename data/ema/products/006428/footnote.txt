@@ -1,0 +1,3 @@
+--¹ One dose (0.2 mL) contains 10 micrograms of SARS-CoV-2 XFG mRNA.
+mNEXSPIKE XFG is a single-stranded, 5’-capped messenger RNA (mRNA) produced using a cell-free in vitro transcription from the corresponding DNA
+template, encoding the N-terminal domain and receptor-binding domain of the viral spike (S) protein of SARS-CoV-2 (XFG).

@@ -1,0 +1,12 @@
+EMA product number: EMEA/H/C/006558
+Name of medicine: Klygefa
+Medicine status: Authorised
+International non-proprietary name (INN) / common name: gefurulimab
+Active substance: gefurulimab
+Therapeutic area (MeSH): Myasthenia Gravis
+ATC code (human): L04AJ12
+Pharmacotherapeutic group (human): Immunosuppressants
+Therapeutic indication: Treatment of adult patients with generalised myasthemia gravis (gMG)
+Biosimilar: No
+Generic or hybrid: 
+Medicine URL: https://www.ema.europa.eu/en/medicines/human/EPAR/klygefa
