@@ -1,0 +1,4 @@
+The available OMOP vocabulary has a standard RxNorm Extension ingredient concept for gefurulimab. It does not capture strength or device. RxNav lists exact branded concepts for the auto-injector (RxCUI 2756639) and prefilled syringe (RxCUI 2756647). Review the mappings when OMOP concept IDs for these RxCUIs are available.
+
+RxNav: https://rxnav.nlm.nih.gov/REST/drugs.json?name=Klygefa
+EMA: https://www.ema.europa.eu/en/documents/assessment-report/klygefa-epar-public-assessment-report_en.pdf
