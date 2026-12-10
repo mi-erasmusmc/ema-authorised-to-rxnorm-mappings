@@ -17,26 +17,26 @@ cod_nacion	nro_definitivo	concept_id	concept_name	concept_code	mapping_type	comm
 727999	10620011IP	40164891	metformin hydrochloride 1000 MG / sitagliptin 50 MG Oral Tablet	861769	EXACT			2026-03-12
 728041	84893	40164891	metformin hydrochloride 1000 MG / sitagliptin 50 MG Oral Tablet	861769	EXACT			2026-03-13
 728607	08456010IP4	40164891	metformin hydrochloride 1000 MG / sitagliptin 50 MG Oral Tablet	861769	EXACT			2026-03-12
-728743	85144	40139098	metformin / sitagliptin Oral Tablet	700516	BROAD	No RxNorm concept for sitagliptin 50 MG / metformin 850 MG Oral Tablet	metformin hydrochloride 850 MG / sitagliptin 50 MG Oral Tablet	2026-03-13
+728743	85144	36887702	Metformin 850 MG / sitagliptin 50 MG Oral Tablet	OMOP988910	EXACT	RxNorm Extension omits hydrochloride in the concept name for the 850 mg metformin hydrochloride strength.	metformin hydrochloride 850 MG / sitagliptin 50 MG Oral Tablet	2026-12-10
 728744	85145	40164891	metformin hydrochloride 1000 MG / sitagliptin 50 MG Oral Tablet	861769	EXACT			2026-03-13
 728745	85145	40164891	metformin hydrochloride 1000 MG / sitagliptin 50 MG Oral Tablet	861769	EXACT			2026-03-13
 729839	10620011IP1	40164891	metformin hydrochloride 1000 MG / sitagliptin 50 MG Oral Tablet	861769	EXACT			2026-03-12
 730606	85858	40164891	metformin hydrochloride 1000 MG / sitagliptin 50 MG Oral Tablet	861769	EXACT			2026-03-13
-730907	85949	40139098	metformin / sitagliptin Oral Tablet	700516	BROAD	No RxNorm concept for sitagliptin 50 MG / metformin 850 MG Oral Tablet	metformin hydrochloride 850 MG / sitagliptin 50 MG Oral Tablet	2026-03-13
+730907	85949	36887702	Metformin 850 MG / sitagliptin 50 MG Oral Tablet	OMOP988910	EXACT	RxNorm Extension omits hydrochloride in the concept name for the 850 mg metformin hydrochloride strength.	metformin hydrochloride 850 MG / sitagliptin 50 MG Oral Tablet	2026-12-10
 730909	85950	40164891	metformin hydrochloride 1000 MG / sitagliptin 50 MG Oral Tablet	861769	EXACT			2026-03-13
 732058	86341	40164891	metformin hydrochloride 1000 MG / sitagliptin 50 MG Oral Tablet	861769	EXACT			2026-03-13
 732411	86437	40164891	metformin hydrochloride 1000 MG / sitagliptin 50 MG Oral Tablet	861769	EXACT			2026-03-13
 732466	08455010IP5	40164891	metformin hydrochloride 1000 MG / sitagliptin 50 MG Oral Tablet	861769	EXACT			2026-03-12
 732856	86584	40164891	metformin hydrochloride 1000 MG / sitagliptin 50 MG Oral Tablet	861769	EXACT			2026-03-13
-732857	86585	40139098	metformin / sitagliptin Oral Tablet	700516	BROAD	No RxNorm concept for sitagliptin 50 MG / metformin 850 MG Oral Tablet	metformin hydrochloride 850 MG / sitagliptin 50 MG Oral Tablet	2026-03-13
-732977	85703	40139098	metformin / sitagliptin Oral Tablet	700516	BROAD	No RxNorm concept for sitagliptin 50 MG / metformin 850 MG Oral Tablet	metformin hydrochloride 850 MG / sitagliptin 50 MG Oral Tablet	2026-03-13
+732857	86585	36887702	Metformin 850 MG / sitagliptin 50 MG Oral Tablet	OMOP988910	EXACT	RxNorm Extension omits hydrochloride in the concept name for the 850 mg metformin hydrochloride strength.	metformin hydrochloride 850 MG / sitagliptin 50 MG Oral Tablet	2026-12-10
+732977	85703	36887702	Metformin 850 MG / sitagliptin 50 MG Oral Tablet	OMOP988910	EXACT	RxNorm Extension omits hydrochloride in the concept name for the 850 mg metformin hydrochloride strength.	metformin hydrochloride 850 MG / sitagliptin 50 MG Oral Tablet	2026-12-10
 732978	85704	40164891	metformin hydrochloride 1000 MG / sitagliptin 50 MG Oral Tablet	861769	EXACT			2026-03-13
 733004	86622	40164891	metformin hydrochloride 1000 MG / sitagliptin 50 MG Oral Tablet	861769	EXACT			2026-03-13
 733069	1211619013	40164891	metformin hydrochloride 1000 MG / sitagliptin 50 MG Oral Tablet	861769	EXACT			2025-12-04
-733098	86673	40139098	metformin / sitagliptin Oral Tablet	700516	BROAD	No RxNorm concept for sitagliptin 50 MG / metformin 850 MG Oral Tablet	metformin hydrochloride 850 MG / sitagliptin 50 MG Oral Tablet	2026-03-13
+733098	86673	36887702	Metformin 850 MG / sitagliptin 50 MG Oral Tablet	OMOP988910	EXACT	RxNorm Extension omits hydrochloride in the concept name for the 850 mg metformin hydrochloride strength.	metformin hydrochloride 850 MG / sitagliptin 50 MG Oral Tablet	2026-12-10
 733099	86674	40164891	metformin hydrochloride 1000 MG / sitagliptin 50 MG Oral Tablet	861769	EXACT			2026-03-13
 733210	86692	40164891	metformin hydrochloride 1000 MG / sitagliptin 50 MG Oral Tablet	861769	EXACT			2026-03-13
-733211	86693	40139098	metformin / sitagliptin Oral Tablet	700516	BROAD	No RxNorm concept for sitagliptin 50 MG / metformin 850 MG Oral Tablet	metformin hydrochloride 850 MG / sitagliptin 50 MG Oral Tablet	2026-03-13
+733211	86693	36887702	Metformin 850 MG / sitagliptin 50 MG Oral Tablet	OMOP988910	EXACT	RxNorm Extension omits hydrochloride in the concept name for the 850 mg metformin hydrochloride strength.	metformin hydrochloride 850 MG / sitagliptin 50 MG Oral Tablet	2026-12-10
 733266	86708	42708168	metformin hydrochloride 1000 MG / sitagliptin 100 MG Extended Release Oral Tablet	1243834	EXACT			2026-03-13
 733267	86708	42708168	metformin hydrochloride 1000 MG / sitagliptin 100 MG Extended Release Oral Tablet	1243834	EXACT			2026-03-13
 733270	86709	42708170	24 HR metformin hydrochloride 1000 MG / sitagliptin 50 MG Extended Release Oral Tablet	1243842	EXACT			2026-03-13
@@ -44,15 +44,16 @@ cod_nacion	nro_definitivo	concept_id	concept_name	concept_code	mapping_type	comm
 733353	86734	40164891	metformin hydrochloride 1000 MG / sitagliptin 50 MG Oral Tablet	861769	EXACT			2026-03-13
 733747	86762	40164891	metformin hydrochloride 1000 MG / sitagliptin 50 MG Oral Tablet	861769	EXACT			2026-03-13
 734292	86821	40164891	metformin hydrochloride 1000 MG / sitagliptin 50 MG Oral Tablet	861769	EXACT			2026-03-13
-734294	86822	40139098	metformin / sitagliptin Oral Tablet	700516	BROAD	No RxNorm concept for sitagliptin 50 MG / metformin 850 MG Oral Tablet	metformin hydrochloride 850 MG / sitagliptin 50 MG Oral Tablet	2026-03-13
+734294	86822	36887702	Metformin 850 MG / sitagliptin 50 MG Oral Tablet	OMOP988910	EXACT	RxNorm Extension omits hydrochloride in the concept name for the 850 mg metformin hydrochloride strength.	metformin hydrochloride 850 MG / sitagliptin 50 MG Oral Tablet	2026-12-10
 734866	86866	42708170	24 HR metformin hydrochloride 1000 MG / sitagliptin 50 MG Extended Release Oral Tablet	1243842	EXACT			2026-03-13
 734867	86867	42708168	metformin hydrochloride 1000 MG / sitagliptin 100 MG Extended Release Oral Tablet	1243834	EXACT			2026-03-13
 758005	87962	40164891	metformin hydrochloride 1000 MG / sitagliptin 50 MG Oral Tablet	861769	EXACT			2026-03-13
-758007	87963	40139098	metformin / sitagliptin Oral Tablet	700516	BROAD	No RxNorm concept for sitagliptin 50 MG / metformin 850 MG Oral Tablet	metformin hydrochloride 850 MG / sitagliptin 50 MG Oral Tablet	2026-03-13
-758033	87971	40164891	metformin hydrochloride 1000 MG / sitagliptin 50 MG Oral Tablet	861769	EXACT			2026-03-13
+758007	87963	36887702	Metformin 850 MG / sitagliptin 50 MG Oral Tablet	OMOP988910	EXACT	RxNorm Extension omits hydrochloride in the concept name for the 850 mg metformin hydrochloride strength.	metformin hydrochloride 850 MG / sitagliptin 50 MG Oral Tablet	2026-12-10
+758033	87971	40164891	metformin hydrochloride 1000 MG / sitagliptin 50 MG Oral Tablet	861769	EXACT	AEMPS SmPC 87971 section 2 confirms 1000 mg metformin hydrochloride despite the 850 mg in des_dosific and principios_activos.		2026-12-10
 758064	87991	40164891	metformin hydrochloride 1000 MG / sitagliptin 50 MG Oral Tablet	861769	EXACT			2026-11-09
-762679	88817	40164891	metformin hydrochloride 1000 MG / sitagliptin 50 MG Oral Tablet	861769	EXACT			2026-03-12
+762679	88817	40164891	metformin hydrochloride 1000 MG / sitagliptin 50 MG Oral Tablet	861769	EXACT	AEMPS SmPC 88817 section 2 confirms 1000 mg metformin hydrochloride despite the 850 mg in principios_activos.		2026-12-10
 763890	89190	40164891	metformin hydrochloride 1000 MG / sitagliptin 50 MG Oral Tablet	861769	EXACT			2026-03-13
+769969	27191	42708170	24 HR metformin hydrochloride 1000 MG / sitagliptin 50 MG Extended Release Oral Tablet	1243842	EXACT	The Metsunix SmPC and presentation 771607 confirm the 50 mg/1000 mg modified-release tablet while des_dosific is under review.		2026-12-10
 771606	27190IP	42708176	metformin hydrochloride 500 MG / sitagliptin 50 MG Extended Release Oral Tablet	1243849	EXACT			2026-11-09
 771607	27191IP1	42708170	24 HR metformin hydrochloride 1000 MG / sitagliptin 50 MG Extended Release Oral Tablet	1243842	EXACT			2026-11-09
 771608	27192IP	42708168	metformin hydrochloride 1000 MG / sitagliptin 100 MG Extended Release Oral Tablet	1243834	EXACT			2026-11-09

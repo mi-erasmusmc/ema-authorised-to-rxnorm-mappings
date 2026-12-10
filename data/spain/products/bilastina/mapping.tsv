@@ -70,4 +70,9 @@ cod_nacion	nro_definitivo	concept_id	concept_name	concept_code	mapping_type	comm
 767557	90306	44033226	Bilastine 20 MG Oral Tablet	OMOP1027857	EXACT			2026-03-13
 767949	85922	44033226	Bilastine 20 MG Oral Tablet	OMOP1027857	EXACT			2026-11-06
 768820	90683	44033226	Bilastine 20 MG Oral Tablet	OMOP1027857	EXACT			2026-05-03
+770559	91259	35887854	Bilastine 10 MG Disintegrating Oral Tablet	OMOP5035359	EXACT	AEMPS SmPC confirms the 10 mg disintegrating tablet while des_dosific is under review.		2026-12-10
+770563	91258	44033226	Bilastine 20 MG Oral Tablet	OMOP1027857	BROAD	AEMPS SmPC confirms the 20 mg disintegrating tablet while des_dosific is under review.	Bilastine 20 MG Disintegrating Oral Tablet	2026-12-10
+770564	91258	44033226	Bilastine 20 MG Oral Tablet	OMOP1027857	BROAD	AEMPS SmPC confirms the 20 mg disintegrating tablet while des_dosific is under review.	Bilastine 20 MG Disintegrating Oral Tablet	2026-12-10
+770703	91306	44033226	Bilastine 20 MG Oral Tablet	OMOP1027857	BROAD	AEMPS SmPC confirms the 20 mg disintegrating tablet while des_dosific is under review.	Bilastine 20 MG Disintegrating Oral Tablet	2026-12-10
+770704	91306	44033226	Bilastine 20 MG Oral Tablet	OMOP1027857	BROAD	AEMPS SmPC confirms the 20 mg disintegrating tablet while des_dosific is under review.	Bilastine 20 MG Disintegrating Oral Tablet	2026-12-10
 771841	BE381211IP1	44033226	Bilastine 20 MG Oral Tablet	OMOP1027857	EXACT			2026-11-06

@@ -8,3 +8,5 @@ cod_nacion	nro_definitivo	concept_id	concept_name	concept_code	mapping_type	comm
 766702	90070	19078751	ivermectin 3 MG Oral Tablet	311207	EXACT			2026-03-13
 769458	90863	19078751	ivermectin 3 MG Oral Tablet	311207	EXACT			2026-11-09
 770272	91147	35409802	Ivermectin 0.01 MG/MG Topical Cream	OMOP1143387	EXACT			2026-11-09
+771376	90070	19078751	ivermectin 3 MG Oral Tablet	311207	EXACT	AEMPS SmPC confirms 3 mg ivermectin per oral tablet while des_dosific is under review.		2026-12-10
+771439	90070	19078751	ivermectin 3 MG Oral Tablet	311207	EXACT	AEMPS SmPC confirms 3 mg ivermectin per oral tablet while des_dosific is under review.		2026-12-10
