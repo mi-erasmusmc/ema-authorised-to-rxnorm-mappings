@@ -1,0 +1,3 @@
+ma_number	concept_id	concept_name	concept_code	mapping_type	comment	suggestion	last_updated_date
+EU/1/26/2081/001	1593222	0.05 ML ranibizumab 10 MG/ML Prefilled Syringe	1864423	BROAD	The 0.165 ML syringe fill provides a single 0.05 ML delivered dose.	0.05 ML ranibizumab-xxxx 10 MG/ML Prefilled Syringe [Fovlussea]	2026-12-11
+EU/1/26/2081/002	19080984	0.05 ML ranibizumab 10 MG/ML Injection	643193	BROAD	The 0.23 ML vial fill provides a single 0.05 ML delivered dose.	0.05 ML ranibizumab-xxxx 10 MG/ML Injection [Fovlussea]	2026-12-11

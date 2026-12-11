@@ -1,0 +1,1 @@
+RxNorm Extension has a standard obicetrapib ingredient concept (OMOP5172210). Searches in RxNorm and RxNorm Extension found no obicetrapib 10 MG Oral Tablet concept. The BROAD mapping captures the ingredient.
