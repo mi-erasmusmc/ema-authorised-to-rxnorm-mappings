@@ -1,0 +1,12 @@
+EMA product number: EMEA/H/C/006757
+Name of medicine: Gevalka
+Medicine status: Authorised
+International non-proprietary name (INN) / common name: ensartinib
+Active substance: ammonia solution, concentrated;ensartinib dihydrochloride
+Therapeutic area (MeSH): Carcinoma, Non-Small-Cell Lung
+ATC code (human): L01ED06
+Pharmacotherapeutic group (human): Antineoplastic agents
+Therapeutic indication: Gevalka is indicated as monotherapy:  for the treatment of adult patients with anaplastic lymphoma kinase (ALK) positive advanced non small cell lung cancer (NSCLC) previously not treated with an ALK inhibitor; for the treatment of adult patients with ALK positive advanced NSCLC previously treated with crizotinib.  For biomarker based patient selection, see section 4.2.
+Biosimilar: No
+Generic or hybrid: 
+Medicine URL: https://www.ema.europa.eu/en/medicines/human/EPAR/gevalka
