@@ -8,9 +8,9 @@ comprehensive publicly available mappings of all EMA authorised products to OMOP
 
 | File | Mappings | Last Updated |
 |------|----------|--------------|
-| `ema-to-rxnorm.tsv` | 17,092 mapped, 46 unmapped | 2026-11-11 |
-| `spain-to-rxnorm.tsv` | 30,894 mapped, 7 unmapped | 2026-11-11 |
-| `latvia-to-rxnorm.tsv` | 35,901 mapped, 3,752 unmapped | 2026-11-06 |
+| `ema-to-rxnorm.tsv` | 17,178 mapped, 43 unmapped | 2026-11-11 |
+| `spain-to-rxnorm.tsv` | 30,979 mapped, 7 unmapped | 2026-11-11 |
+| `latvia-to-rxnorm.tsv` | 35,904 mapped, 3,749 unmapped | 2026-11-06 |
 
 Mapped counts include rows with a populated `concept_id`; unmapped counts include all other rows.
 
